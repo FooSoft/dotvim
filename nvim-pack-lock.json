@@ -16,10 +16,6 @@
       "rev": "5e8ea53418336be4b9a10600318cae8749063fdb",
       "src": "https://github.com/dlyongemallo/diffview-plus.nvim"
     },
-    "f5.nvim": {
-      "rev": "2dc5ad5ff439462919c33923ad6865a745cbd4e8",
-      "src": "https://git.yatskov.com/alex/f5.nvim"
-    },
     "fzf-lua": {
       "rev": "a3b5e6bebcc604d0286fffa1c4eb05b066a2a198",
       "src": "https://github.com/ibhagwan/fzf-lua.git"
@@ -51,10 +47,6 @@
     "vim-better-whitespace": {
       "rev": "de99b55a6fe8c96a69f9376f16b1d5d627a56e81",
       "src": "https://github.com/ntpeters/vim-better-whitespace.git"
-    },
-    "vim-commentary": {
-      "rev": "64a654ef4a20db1727938338310209b6a63f60c9",
-      "src": "https://github.com/tpope/vim-commentary.git"
     },
     "vim-dirvish": {
       "rev": "a92cb792b0246e757c5c1e86acee054d670a206d",
