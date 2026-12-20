@@ -42,12 +42,7 @@ if agent then
                 args = {}
             },
         },
-        window = {
-            float = { border = 'rounded' },
-            height = 0.85,
-            position = 'float',
-            width = 0.85,
-        },
+        window = { position = 'right', width = 0.5 },
     })
 
     -- Hide the chat window if shown (keeping the session alive), else open it.
