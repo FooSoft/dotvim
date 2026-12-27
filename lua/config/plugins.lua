@@ -47,15 +47,7 @@ if agent then
 
     -- Hide the chat window if shown (keeping the session alive), else open it.
     local function toggle_boomer()
-        vim.cmd.stopinsert()
-        local status = require('boomer').status()
-        local windows = status and vim.fn.win_findbuf(status.buf) or {}
-        for _, win in ipairs(windows) do
-            vim.api.nvim_win_close(win, true)
-        end
-        if #windows == 0 then
-            require('boomer').open()
-        end
+        require('boomer').toggle()
     end
 
     for _, lhs in ipairs({ '<a-\\>', '<c-\\>' }) do

@@ -5,23 +5,23 @@
       "src": "https://github.com/FooSoft/argonaut.nvim"
     },
     "boomer.nvim": {
-      "rev": "9403af5e2c040516acfb6971f3f3e43565647638",
+      "rev": "0213249dbb32958b69a5467892ea7452c6ccd461",
       "src": "https://github.com/FooSoft/boomer.nvim"
     },
     "catppuccin.nvim": {
-      "rev": "edefef779ab08ce1a4a404713e3012b0d202bd35",
+      "rev": "0fc09c2756ba025daca0ade5134665cadd78c5c9",
       "src": "https://github.com/catppuccin/nvim.git"
     },
     "diffview-plus.nvim": {
-      "rev": "5e8ea53418336be4b9a10600318cae8749063fdb",
+      "rev": "a33b75f7a611e5861599d7d52577c1625244a49c",
       "src": "https://github.com/dlyongemallo/diffview-plus.nvim"
     },
     "fzf-lua": {
-      "rev": "a3b5e6bebcc604d0286fffa1c4eb05b066a2a198",
+      "rev": "eabc3960f3b6748f4d799ab7d5774538b5150f4c",
       "src": "https://github.com/ibhagwan/fzf-lua.git"
     },
     "gitsigns.nvim": {
-      "rev": "166c03131e6a3528f692dd89f37668d991f17baa",
+      "rev": "af9d944f1975414b5642cc189fb80af65f04d547",
       "src": "https://github.com/lewis6991/gitsigns.nvim.git"
     },
     "guid.nvim": {
