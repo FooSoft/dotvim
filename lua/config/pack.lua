@@ -42,6 +42,12 @@ vim.api.nvim_create_user_command(
     { desc = 'Review updates for all managed plugins', force = true }
 )
 
+vim.api.nvim_create_user_command(
+    'PackSync',
+    function() vim.pack.update(nil, { target = 'lockfile' }) end,
+    { desc = 'Review changes to match installed plugins to the lockfile', force = true }
+)
+
 -- Removes installed plugins but keeps the lockfile, so they reinstall at the locked revisions on next start.
 vim.api.nvim_create_user_command('PackClear', function()
     local plug_dir = vim.fs.joinpath(vim.fn.stdpath('data'), 'site', 'pack', 'core')
