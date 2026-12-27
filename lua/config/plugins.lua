@@ -95,7 +95,8 @@ util.keymap('n', '<leader>dd', ':DiffviewOpen ', { silent = false, desc = 'Open 
 -- fzf-lua
 if util.has_executable('fzf') then
     local fzf_lua = require('fzf-lua')
-    fzf_lua.register_ui_select()
+    -- The default 'hide' profile never calls on_choice when <CR> has no match.
+    fzf_lua.register_ui_select({ no_hide = true })
     fzf_lua.setup({
         fzf_colors = true,
         winopts = {
