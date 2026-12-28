@@ -1,0 +1,115 @@
+[submodule "pack/plugins/start/argonaut.nvim"]
+	path = pack/plugins/start/argonaut.nvim
+	url = https://github.com/FooSoft/argonaut.nvim
+	shallow = true
+	ignore = dirty
+[submodule "pack/plugins/start/boomer.nvim"]
+	path = pack/plugins/start/boomer.nvim
+	url = https://github.com/FooSoft/boomer.nvim
+	shallow = true
+	ignore = dirty
+[submodule "pack/plugins/start/catppuccin.nvim"]
+	path = pack/plugins/start/catppuccin.nvim
+	url = https://github.com/catppuccin/nvim.git
+	shallow = true
+	ignore = dirty
+[submodule "pack/plugins/start/diffview-plus.nvim"]
+	path = pack/plugins/start/diffview-plus.nvim
+	url = https://github.com/dlyongemallo/diffview-plus.nvim
+	shallow = true
+	ignore = dirty
+[submodule "pack/plugins/opt/fzf-lua"]
+	path = pack/plugins/opt/fzf-lua
+	url = https://github.com/ibhagwan/fzf-lua.git
+	shallow = true
+	ignore = dirty
+[submodule "pack/plugins/start/gitsigns.nvim"]
+	path = pack/plugins/start/gitsigns.nvim
+	url = https://github.com/lewis6991/gitsigns.nvim.git
+	shallow = true
+	ignore = dirty
+[submodule "pack/plugins/start/guid.nvim"]
+	path = pack/plugins/start/guid.nvim
+	url = https://github.com/FooSoft/guid.nvim
+	shallow = true
+	ignore = dirty
+[submodule "pack/plugins/start/revolver.nvim"]
+	path = pack/plugins/start/revolver.nvim
+	url = https://github.com/FooSoft/revolver.nvim
+	shallow = true
+	ignore = dirty
+[submodule "pack/plugins/opt/suda.vim"]
+	path = pack/plugins/opt/suda.vim
+	url = https://github.com/lambdalisue/suda.vim.git
+	shallow = true
+	ignore = dirty
+[submodule "pack/plugins/start/toggleterm.nvim"]
+	path = pack/plugins/start/toggleterm.nvim
+	url = https://github.com/akinsho/toggleterm.nvim.git
+	shallow = true
+	ignore = dirty
+[submodule "pack/plugins/start/vim-abolish"]
+	path = pack/plugins/start/vim-abolish
+	url = https://github.com/tpope/vim-abolish.git
+	shallow = true
+	ignore = dirty
+[submodule "pack/plugins/start/vim-better-whitespace"]
+	path = pack/plugins/start/vim-better-whitespace
+	url = https://github.com/ntpeters/vim-better-whitespace.git
+	shallow = true
+	ignore = dirty
+[submodule "pack/plugins/start/vim-dirvish"]
+	path = pack/plugins/start/vim-dirvish
+	url = https://github.com/justinmk/vim-dirvish.git
+	shallow = true
+	ignore = dirty
+[submodule "pack/plugins/start/vim-dispatch"]
+	path = pack/plugins/start/vim-dispatch
+	url = https://github.com/tpope/vim-dispatch.git
+	shallow = true
+	ignore = dirty
+[submodule "pack/plugins/start/vim-easy-align"]
+	path = pack/plugins/start/vim-easy-align
+	url = https://github.com/junegunn/vim-easy-align.git
+	shallow = true
+	ignore = dirty
+[submodule "pack/plugins/start/vim-indent-object"]
+	path = pack/plugins/start/vim-indent-object
+	url = https://github.com/michaeljsmith/vim-indent-object.git
+	shallow = true
+	ignore = dirty
+[submodule "pack/plugins/start/vim-jdaddy"]
+	path = pack/plugins/start/vim-jdaddy
+	url = https://github.com/tpope/vim-jdaddy.git
+	shallow = true
+	ignore = dirty
+[submodule "pack/plugins/start/vim-quickhl"]
+	path = pack/plugins/start/vim-quickhl
+	url = https://github.com/t9md/vim-quickhl.git
+	shallow = true
+	ignore = dirty
+[submodule "pack/plugins/start/vim-repeat"]
+	path = pack/plugins/start/vim-repeat
+	url = https://github.com/tpope/vim-repeat
+	shallow = true
+	ignore = dirty
+[submodule "pack/plugins/start/vim-rooter"]
+	path = pack/plugins/start/vim-rooter
+	url = https://github.com/airblade/vim-rooter.git
+	shallow = true
+	ignore = dirty
+[submodule "pack/plugins/start/vim-sort-motion"]
+	path = pack/plugins/start/vim-sort-motion
+	url = https://github.com/christoomey/vim-sort-motion.git
+	shallow = true
+	ignore = dirty
+[submodule "pack/plugins/start/vim-surround"]
+	path = pack/plugins/start/vim-surround
+	url = https://github.com/tpope/vim-surround
+	shallow = true
+	ignore = dirty
+[submodule "pack/plugins/start/vim-unimpaired"]
+	path = pack/plugins/start/vim-unimpaired
+	url = https://github.com/tpope/vim-unimpaired.git
+	shallow = true
+	ignore = dirty

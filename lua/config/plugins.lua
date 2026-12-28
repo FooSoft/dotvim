@@ -59,6 +59,9 @@ end
 require('catppuccin').setup({
     flavour = 'macchiato',
     show_end_of_buffer = true,
+    -- Auto-detection only sees vim.pack/lazy plugins; list integrations for submodule plugins explicitly.
+    auto_integrations = false,
+    integrations = { fzf = true, gitsigns = true },
     styles = { conditionals = {}, miscs = {} },
     custom_highlights = {
         ExtraWhitespace = { link = 'Search' },
@@ -94,6 +97,8 @@ util.keymap('n', '<leader>dd', ':DiffviewOpen ', { silent = false, desc = 'Open 
 
 -- fzf-lua
 if util.has_executable('fzf') then
+    vim.cmd.packadd('fzf-lua')
+
     local fzf_lua = require('fzf-lua')
     -- The default 'hide' profile never calls on_choice when <CR> has no match.
     fzf_lua.register_ui_select({ no_hide = true })
@@ -188,6 +193,11 @@ util.keymap({ 'x', 'o' }, 'ag', ':<c-u>GuidObject<cr>')
 
 -- revolver.nvim
 util.keymap('n', 'gfs', vim.cmd.Revolve)
+
+-- suda.vim
+if util.is_unix() then
+    vim.cmd.packadd('suda.vim')
+end
 
 -- toggleterm.nvim
 require('toggleterm').setup({})
