@@ -5,7 +5,7 @@
       "src": "https://github.com/FooSoft/argonaut.nvim"
     },
     "boomer.nvim": {
-      "rev": "d11a987adfec7b63df4b385561f58ef18e0d270b",
+      "rev": "56fe75d7032ab6a735993d56b9a7119551aa5cc7",
       "src": "https://github.com/FooSoft/boomer.nvim"
     },
     "catppuccin.nvim": {
