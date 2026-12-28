@@ -217,7 +217,8 @@ config_lsp('clangd', {
         },
     },
     handlers = {
-        ['textDocument/publishDiagnostics'] = function(err, result, ctx, config)
+        ['textDocument/publishDiagnostics'] = function(err, result, ctx)
+            -- clangd diagnostics are intentionally suppressed on Windows.
             if util.is_windows() then
                 return
             end
@@ -226,7 +227,7 @@ config_lsp('clangd', {
                     client_id = ctx.client_id, version = result.version, diagnostics = result.diagnostics,
                 } or nil
             end
-            vim.lsp.diagnostic.on_publish_diagnostics(err, result, ctx, config)
+            vim.lsp.diagnostic.on_publish_diagnostics(err, result, ctx)
         end,
     },
 })
@@ -255,7 +256,7 @@ config_lsp('jedi-language-server', {
 
 local lua_server = vim.fn.exepath('lua-language-server')
 if lua_server == '' then
-    lua_server = vim.fn.stdpath('config') .. '/lls/bin/lua-language-server'
+    lua_server = vim.fs.joinpath(vim.fn.stdpath('data'), 'lls', 'bin', 'lua-language-server')
 end
 
 config_lsp('lua-language-server', {

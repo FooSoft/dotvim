@@ -70,6 +70,7 @@ require('catppuccin').setup({
 
 vim.cmd.colorscheme('catppuccin')
 
+-- diffview-plus.nvim
 require('diffview').setup({
     enhanced_diff_hl = true,
     use_icons = false,
@@ -213,7 +214,7 @@ vim.g.dirvish_mode = ':sort ,^.*[\\/],'
 -- vim-easy-align
 vim.g.easy_align_ignore_groups = {}
 util.keymap('n', 'ga', '<plug>(EasyAlign)')
-util.keymap('v', '<cr>', '<plug>(EasyAlign)')
+util.keymap('x', '<cr>', '<plug>(EasyAlign)')
 
 -- vim-quickhl
 util.keymap({ 'n', 'x' }, '<leader>K', '<Plug>(quickhl-manual-reset)')
