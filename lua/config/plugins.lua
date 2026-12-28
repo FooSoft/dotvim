@@ -155,7 +155,7 @@ require('gitsigns').setup({
         local gitsigns = require('gitsigns')
 
         local filetype = vim.bo[bufnr].filetype
-        if filetype == 'dirvish' or filetype == 'netrw' then
+        if filetype == 'directory' or filetype == 'netrw' then
             return false
         end
 
@@ -207,9 +207,6 @@ require('toggleterm').setup({})
 for _, lhs in ipairs({ '<c-/>', '<c-_>' }) do
     util.keymap({ 'n', 't' }, lhs, '<cmd>ToggleTerm direction=float<cr>')
 end
-
--- vim-dirvish
-vim.g.dirvish_mode = ':sort ,^.*[\\/],'
 
 -- vim-easy-align
 vim.g.easy_align_ignore_groups = {}

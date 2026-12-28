@@ -51,6 +51,7 @@ util.keymap('n', '<leader>w', '<cmd>w<cr>')
 util.keymap('n', '<leader>x', '<cmd>x<cr>')
 util.keymap('n', 'j', 'gj')
 util.keymap('n', 'k', 'gk')
+util.keymap('n', '-', '<Plug>(nvim-dir-up)')
 
 -- split keymaps
 util.keymap({ 'n', 'v' }, '<a-=>', '<c-w><c-=>')
